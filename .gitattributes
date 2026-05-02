@@ -2,3 +2,4 @@
 Data,[[:space:]]mapper[[:space:]]and[[:space:]]combiner filter=lfs diff=lfs merge=lfs -text
 Task[[:space:]]Priority/tasks_with_prior.txt filter=lfs diff=lfs merge=lfs -text
 tasks_with_prior.txt filter=lfs diff=lfs merge=lfs -text
+*.log filter=lfs diff=lfs merge=lfs -text
